@@ -1,0 +1,11 @@
+.valittu {
+  background: #cde7ff;
+}
+
+li {
+  cursor: pointer;
+}
+
+.ylittynyt {
+  color: red;
+}

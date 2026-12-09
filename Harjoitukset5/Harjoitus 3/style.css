@@ -1,0 +1,16 @@
+.valittu {
+  background: #cde7ff;
+}
+
+li {
+  cursor: pointer;
+}
+
+.ylittynyt {
+  color: red;
+}
+
+body.tumma {
+  background-color: #161616;
+  color: white;
+}

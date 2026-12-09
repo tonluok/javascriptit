@@ -12,7 +12,7 @@ const tuotteet = [
 
 const KalliitTuotteet = tuotteet.map(tuote => ({
     ...tuote,
-    hinta: (tuote.hinta * 1.2).toFixed(2)
+    hinta: (tuote.hinta * 1.1).toFixed(2)
 }));
 
 console.table(KalliitTuotteet);
